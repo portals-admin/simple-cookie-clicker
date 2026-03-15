@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Cookie Clicker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game">
+
+    <!-- Left panel: cookie + stats -->
+    <section id="panel-left">
+      <h1 id="cookie-count">0 cookies</h1>
+      <p id="cps-display">per second: 0</p>
+      <p id="cpc-display">per click: 1</p>
+
+      <div id="cookie-wrapper">
+        <button id="cookie-btn" aria-label="Click to earn cookies">🍪</button>
+      </div>
+
+      <!-- Click-particle container -->
+      <div id="particles" aria-hidden="true"></div>
+    </section>
+
+    <!-- Middle panel: upgrades -->
+    <section id="panel-middle">
+      <h2>Upgrades</h2>
+      <ul id="upgrades-list"></ul>
+    </section>
+
+    <!-- Right panel: buildings (auto-clickers) -->
+    <section id="panel-right">
+      <h2>Buildings</h2>
+      <ul id="buildings-list"></ul>
+    </section>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
